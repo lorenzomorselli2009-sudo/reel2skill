@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environments, secrets & session cookies (never commit!)
+.venv/
+.env
+.env.*
+!.env.example
+*cookies*.txt
+*.cookies
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Caches, local skill outputs & media artifacts
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.reel2skill_cache/
+.agents/
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.mkv
+*.webm

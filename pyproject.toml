@@ -1,0 +1,86 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "reel2skill"
+version = "0.2.0"
+description = "Turn short-form videos (Reels, TikToks, Shorts, MP4s) into timestamped discussions, verified tech discoveries, reproducible playbooks, and safe portable AI agent skills."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+    { name = "Lorenzo" },
+]
+keywords = [
+    "ai-agents",
+    "mcp",
+    "skills",
+    "video",
+    "multimodal",
+    "yt-dlp",
+    "ffmpeg",
+    "whisper",
+    "ollama",
+    "prompt-injection",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Code Generators",
+]
+dependencies = [
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "typer>=0.12",
+    "rich>=13.7",
+    "httpx>=0.27",
+    "pyyaml>=6.0",
+    "pillow>=10.0",
+    "yt-dlp>=2024.1",
+    "mcp>=2.0",
+    "google-genai>=3.2.0",
+]
+
+[project.optional-dependencies]
+local-stt = [
+    "faster-whisper>=1.0",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+reel2skill = "reel2skill.cli:main"
+reel2skill-mcp = "reel2skill.mcp_server:main"
+
+[project.urls]
+Homepage = "https://github.com/lorenzomorselli2009-sudo/reel2skill"
+Repository = "https://github.com/lorenzomorselli2009-sudo/reel2skill"
+Issues = "https://github.com/lorenzomorselli2009-sudo/reel2skill/issues"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.6",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/reel2skill"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
