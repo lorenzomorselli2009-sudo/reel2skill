@@ -1,6 +1,7 @@
 # reel2skill
 
 [![CI](https://github.com/lorenzomorselli2009-sudo/reel2skill/actions/workflows/ci.yml/badge.svg)](https://github.com/lorenzomorselli2009-sudo/reel2skill/actions/workflows/ci.yml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/lorenzomorselli2009-sudo/reel2skill/badges/score.svg)](https://glama.ai/mcp/servers/lorenzomorselli2009-sudo/reel2skill)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![MCP 2.x Server](https://img.shields.io/badge/MCP-2.x%20Server-blueviolet)](https://modelcontextprotocol.io/)
 [![Local Whisper + Ollama](https://img.shields.io/badge/Local%20AI-Whisper%20CPU%20%2B%20Ollama-0f766e)](#cloud-vs-local-providers-zero-vram--vram-safe-modes)
